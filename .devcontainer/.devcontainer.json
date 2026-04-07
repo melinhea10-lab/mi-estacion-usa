@@ -1,0 +1,17 @@
+{
+    "name": "Escritorio Remoto USA",
+    "image": "mcr.microsoft.com/devcontainers/universal:latest",
+    "features": {
+        "ghcr.io/devcontainers/features/desktop-lite:1": {
+            "version": "latest",
+            "password": "Hello_26"
+        }
+    },
+    "customizations": {
+        "codespaces": {
+            "openFiles": ["README.md"]
+        }
+    },
+    "forwardPorts": [6080],
+    "postCreateCommand": "sudo apt update && sudo apt install -y firefox"
+}
